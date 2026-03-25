@@ -1,0 +1,318 @@
+body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f5f5f5;
+}
+
+/* Navbar */
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 60px;
+  background:white;
+  box-shadow:0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo{
+  color:#e23744;
+  font-size:28px;
+}
+
+.nav-links{
+  display:flex;
+  gap:25px;
+  align-items:center;
+}
+
+.nav-links p{
+  cursor:pointer;
+}
+
+/* Hero */
+
+.hero{
+  text-align:center;
+  padding:100px;
+  background-image:url("https://images.unsplash.com/photo-1504674900247-0877df9cc836");
+  background-size:cover;
+  background-position:center;
+  color:white;
+  grid-template-columns: repeat(4,1fr);
+}
+
+.hero input{
+  padding:12px;
+  width:380px;
+  border-radius:25px;
+  border:none;
+  margin-top:15px;
+  font-size:16px;
+}
+
+/* Cards */
+
+.cards{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  margin-top:40px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  width:220px;
+  border-radius:12px;
+  text-align:center;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* Food Section */
+
+.food-section{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  padding:40px 60px;
+}
+
+/* Food Card */
+
+.food-card{
+  background:white;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.food-card:hover{
+  transform:scale(1.05);
+}
+
+.food-card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+}
+
+.food-card h3{
+  font-size:18px;
+  margin:12px 10px 5px;
+}
+
+.food-card p{
+  font-size:14px;
+  margin:3px 10px;
+  color:#555;
+}
+
+.details{
+  display:flex;
+  justify-content:space-between;
+  padding:10px;
+}
+
+.rating{
+  background:#267e3e;
+  color:white;
+  padding:4px 8px;
+  border-radius:5px;
+  font-size:14px;
+}
+
+.price{
+  font-weight:bold;
+}
+
+/* Add to Cart Button */
+
+.add-btn{
+  width:90%;
+  margin:12px auto 15px;
+  display:block;
+  padding:10px;
+  background:#e23744;
+  color:white;
+  border:none;
+  border-radius:8px;
+  font-size:15px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.add-btn:hover{
+  background:#c81d2a;
+  transform:scale(1.05);
+}
+
+/* Cart Controls (+ - buttons) */
+
+.cart-controls{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin:12px 0 15px;
+}
+
+.cart-controls button{
+  width:32px;
+  height:32px;
+  border:none;
+  border-radius:6px;
+  background:#e23744;
+  color:white;
+  font-size:18px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.cart-controls button:hover{
+  background:#c81d2a;
+}
+
+.cart-controls span{
+  font-size:16px;
+  font-weight:bold;
+  width:25px;
+  text-align:center;
+}
+
+/* Extra Hover Effect */
+
+.food-card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 8px 18px rgba(0,0,0,0.15);
+}
+
+/* Hero Search Focus */
+
+.hero input:focus{
+  outline:none;
+  box-shadow:0 0 8px rgba(226,55,68,0.6);
+}
+
+/* Navbar Hover */
+
+.nav-links p:hover{
+  color:#e23744;
+  font-weight:bold;
+}
+
+/* ================= CART NAVBAR ================= */
+
+.cart-navbar{
+  position:relative;
+  cursor:pointer;
+  font-size:18px;
+}
+
+/* Cart Dropdown */
+
+.cart-dropdown{
+  position:absolute;
+  top:40px;
+  right:0;
+  width:260px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.2);
+  padding:15px;
+  display:none;
+  z-index:100;
+}
+
+/* Show cart when hover */
+
+.cart-navbar:hover .cart-dropdown{
+  display:block;
+}
+
+/* Cart Item */
+
+.cart-item{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:12px;
+  padding-bottom:10px;
+  border-bottom:1px solid #eee;
+}
+
+.cart-item img{
+  width:45px;
+  height:45px;
+  border-radius:6px;
+  object-fit:cover;
+}
+
+.cart-item h4{
+  margin:0;
+  font-size:14px;
+}
+
+.cart-item p{
+  margin:0;
+  font-size:12px;
+  color:#777;
+}
+
+/* Cart Buttons */
+
+.cart-btns{
+  margin-left:auto;
+  display:flex;
+  gap:5px;
+}
+
+.cart-btns button{
+  width:25px;
+  height:25px;
+  border:none;
+  background:#e23744;
+  color:white;
+  border-radius:4px;
+  cursor:pointer;
+}
+
+.cart-btns button:hover{
+  background:#c81d2a;
+}
+
+/* Empty Cart */
+
+.cart-dropdown p{
+  text-align:center;
+  font-size:14px;
+  color:#777;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+  .cards{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .food-section{
+    padding:30px 20px;
+  }
+
+  .hero{
+    padding:70px 20px;
+  }
+
+  .hero input{
+    width:250px;
+  }
+
+}

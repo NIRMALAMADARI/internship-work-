@@ -1,0 +1,23 @@
+.nav{
+    /* border: 2px solid red; */
+    height: 300px;
+    width:auto;
+    background-color: burlywood;
+    
+}
+.li{
+    display: flex;
+    justify-content:end;
+    align-content: center;
+    font: size 100px;;
+    gap: 30px;
+    padding: 35px;
+    font: size 22px;
+    font-weight: bold;
+    height: 100px;
+    color: azure;
+    margin: 0;  
+    
+    
+}
+
